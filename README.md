@@ -1,4 +1,4 @@
-# 🥚 Raf — ESP32 Virtual Pet
+# ESP32 Virtual Pet
 
 A modern Tamagotchi-style virtual pet running on an **ESP32-C3**, with an animated **OLED face**, **capacitive touch interaction**, and a **mobile-friendly web dashboard** served straight from the device over its own Wi‑Fi access point. No cloud, no backend — the ESP32 *is* the server.
 
