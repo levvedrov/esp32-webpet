@@ -267,4 +267,4 @@ Ideas that would be nice to add:
 
 ## License
 
-No license file is currently included. Add one (MIT is a common, permissive choice) before sharing the repo publicly.
+GNU GPL V3 Licensed
